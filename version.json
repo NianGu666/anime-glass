@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "0.5.7-beta",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/NianGu666/anime-glass/main/ANIME-GLASS-v0.5.7-beta.apk",
-  "changelog": "· 修复头像库点头像进不了详情、无法保存\n· 下载按域名自动匹配 Referer，taizen 图不再被防盗链拦截\n· 保存的文件扩展名跟随服务器实际返回的类型\n· 头像复用详情页的收藏 / 下载 / 设为壁纸",
-  "fileSize": 5679824,
-  "sha256": "3ca5c1af408f5c0b17db2359d0ff50e01c706d660b9d6a50c5f755a422ee4114",
+  "versionCode": 20,
+  "versionName": "0.5.8-beta",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/NianGu666/anime-glass/main/ANIME-GLASS-v0.5.8-beta.apk",
+  "changelog": "· 通知中心上线：下载完成、发现新版本都有记录，铃铛显示真实未读数\n· 等级系统按真实行为计算（收藏×3 + 下载×5 + 浏览×1），带升级进度条\n· 下载管理点进详情改为显示本地文件，断网也能看；文件被删会明确提示\n· 本地已下载的图再点下载不再重复联网",
+  "fileSize": 5696208,
+  "sha256": "feb55c34303bb42221ffffe4ca8981ca05e07e88b036e2cabb43501b83338fda",
   "forceUpdate": false
 }
