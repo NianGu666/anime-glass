@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "0.5.8-beta",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/NianGu666/anime-glass/main/ANIME-GLASS-v0.5.8-beta.apk",
-  "changelog": "· 通知中心上线：下载完成、发现新版本都有记录，铃铛显示真实未读数\n· 等级系统按真实行为计算（收藏×3 + 下载×5 + 浏览×1），带升级进度条\n· 下载管理点进详情改为显示本地文件，断网也能看；文件被删会明确提示\n· 本地已下载的图再点下载不再重复联网",
-  "fileSize": 5696208,
-  "sha256": "feb55c34303bb42221ffffe4ca8981ca05e07e88b036e2cabb43501b83338fda",
+  "versionCode": 29,
+  "versionName": "0.6.0",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/NianGu666/anime-glass/main/ANIME-GLASS-v0.6.0.apk",
+  "changelog": "· 通知中心上线，铃铛显示真实未读数\n· 等级系统按真实行为计算，新增升级进度条\n· 下载管理进详情改为读取本地文件，断网也能看\n· 头像库修复点击无响应，可收藏/下载/设为壁纸\n· 头像下载修复防盗链拦截\n· 分类封面先显示内置图，随机图逐张淡入替换\n· 分类页刷新立即清空旧图，失败可重试\n· 底部导航栏按参考图重制为大圆角悬浮胶囊",
+  "fileSize": 5738614,
+  "sha256": "8e043bbd9c88c2e706b17e1359f02317ddfd14f099460ba92aa520ecdee90df4",
   "forceUpdate": false
 }
